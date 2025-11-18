@@ -1,0 +1,110 @@
+/* --- ESTILOS CSS --- */
+
+        /* Estilos Generales y Tipografía */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #fce4ec; /* Rosa muy claro y festivo */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* --- 1. SECCIÓN DE BIENVENIDA --- */
+        header {
+            padding: 40px 20px;
+            background-color: #ff80ab; /* Rosa brillante */
+            color: white;
+            border-radius: 10px 10px 0 0;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Para que sea redonda */
+            object-fit: cover;
+            border: 5px solid #fff;
+            margin-top: -80px; /* Sube la imagen un poco */
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* --- 2. EL MENSAJE PERSONALIZADO --- */
+        .message-section {
+            padding: 20px;
+            border-bottom: 2px dashed #ff80ab;
+            margin-bottom: 30px;
+        }
+
+        .message-section p {
+            line-height: 1.8;
+            font-size: 1.1em;
+            max-width: 700px;
+            margin: 20px auto;
+        }
+
+        .signature {
+            font-style: italic;
+            margin-top: 30px;
+            font-weight: bold;
+        }
+
+        /* --- 3. GALERÍA DE RECUERDOS --- */
+        .gallery-section {
+            padding: 20px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* 3 columnas en pantallas grandes */
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .gallery-item img:hover {
+            transform: scale(1.05);
+        }
+        
+        /* --- 5. INFORMACIÓN PRÁCTICA (OPCIONAL) --- */
+        .event-info {
+            background-color: #ffe0b2; /* Tono naranja suave */
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+        
+        .rsvp-button {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 15px;
+            background-color: #ff5722; /* Naranja fuerte */
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
